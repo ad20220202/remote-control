@@ -5,6 +5,7 @@ mod host;
 mod input;
 mod keys;
 mod lobby;
+mod lobby_ui;
 mod sound;
 #[path = "viewer.rs"]
 mod view;
